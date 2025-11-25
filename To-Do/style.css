@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #4f6ef7, #7e9bff);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 380px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.input-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select {
+    padding: 12px;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+    background: #4f6ef7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #354ce0;
+}
+
+ul {
+    margin-top: 20px;
+    list-style: none;
+}
+
+li {
+    background: #f3f3ff;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    animation: fadeIn 0.3s ease-in-out;
+    border-left: 8px solid #4f6ef7;
+}
+
+.category-tag {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 5px;
+    width: fit-content;
+    margin-bottom: 6px;
+    color: white;
+}
+
+.deadline {
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* CATEGORY COLORS */
+.work { background: #ff9800; }
+.home { background: #4caf50; }
+.study { background: #2196f3; }
+
+/* DEADLINE ALERTS */
+.deadline.upcoming { color: green; }
+.deadline.soon { color: orange; }
+.deadline.expired { color: red; }
+
+.options {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn, .delete-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.edit-btn { background: #f0b400; color: white; }
+.edit-btn:hover { background: #d99800; }
+
+.delete-btn { background: #e63946; color: white; }
+.delete-btn:hover { background: #c92c38; }
+
+.completed .text {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
